@@ -5,7 +5,12 @@ updates:
     directory: /
     schedule:
       interval: daily
+  # Updates to the workflow's actions, in a single pull request a month.
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    groups:
+      actions:
+        patterns:
+          - "*"
